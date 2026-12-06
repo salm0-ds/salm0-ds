@@ -7,10 +7,6 @@ I'm Saaim, an AI Engineer focused on building and deploying practical AI applica
 AI Engineering · Applied AI · AI Systems · Infrastructure · Cloud · Agents · RAG · MCP · Computer Vision · Embodied AI
 
 
-## 🌐 Connect:
-[![LinkedIn](https://img.shields.io/badge/LinkedIn-%230077B5.svg?logo=linkedin&logoColor=white)](https://linkedin.com/in/saaim-a-94342b241)
-
-
 ## 💻 Tech Stack
 #### AI / ML
 
