@@ -2,15 +2,7 @@
 
 I'm Saaim, an AI Engineer focused on building and deploying practical AI applications and systems.
 
-#### 🌱 Currently learning
-- Agentic AI, RAG, MCP
-- Production-grade AI engineering
-- Applied AI
-- Systems design
-- Networking
-- Docker, AWS and cloud infrastructure
-
-#### 🎯 Interested in
+#### 🎯 Working in
 
 AI Engineering · Applied AI · AI Systems · Infrastructure · Cloud · Agents · RAG · MCP · Computer Vision · Embodied AI
 
